@@ -1,6 +1,8 @@
 whisper:
     candy:
         base: cachyos.cachyos
+        builder:
+            pixi: arch.arch-builder
         platform:
             - linux/amd64
         description: |
