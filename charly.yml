@@ -5,7 +5,7 @@ import:
     # The CachyOS base image, as a namespace, so the box can say `base: cachyos.cachyos`.
     # At the PROJECT root, not in the discovered box file: a namespace mounted by a discovered
     # document resolves only for that document's own lookups and not for the box's base.
-    - cachyos: '@github.com/opencharly/distro-cachyos:v2026.342.1152'
+    - cachyos: '@github.com/opencharly/distro-cachyos:v2026.343.1134'
     # The builder vocabulary the pixi candies need (`builder: pixi: arch.arch-builder`).
     - arch: '@github.com/opencharly/distro-arch:v2026.343.0141'
 discover:
