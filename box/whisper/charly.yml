@@ -12,7 +12,7 @@ whisper:
             cache is a host bind (the shared store) and the candy pins HOME to the image
             user's home so a bound deployment uses it.
         candy:
-            - '@github.com/opencharly/layer-whisper:v2026.325.1751'
+            - '@github.com/opencharly/layer-whisper:v2026.343.0120'
             # The base declares init: supervisord; its depends_candy is materialized only when a
             # candy in the SCANNED set names it, so a standalone consumer pins it here.
-            - '@github.com/opencharly/layer-supervisord:v2026.330.2000'
+            - '@github.com/opencharly/layer-supervisord:v2026.338.0850'
